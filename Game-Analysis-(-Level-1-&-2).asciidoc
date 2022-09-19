@@ -15,7 +15,7 @@ Right and left only
 No diagonal
 ----
 
-. Movement in 4 directions:  
+.. Movement in 4 directions:  
 
 ----
 Up: Button 	▲ 
