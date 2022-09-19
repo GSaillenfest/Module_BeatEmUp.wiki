@@ -80,91 +80,189 @@ Super Combo: X + C (prolonged click: Combo timer in upper left side)
 ----
   
 
-Jump:  
+. Jump:  
 
+----
 Button: X 
+----
 
+
+----
 Cannot move out of Camera restriction 
 
+----
+
+----
 Has 2 Lives 
 
+----
+
+----
 If death ½ life: instant respawn 
+----
+
 
  
 
 # Enemies: 
 
-Spawn after a small delay: 
+. Spawn after a small delay: 
 
+----
 On the sides 
 
+----
+
+----
 Outside camera bounds 
 
+----
+
+----
 Random starting direction  
 
+----
+
+----
 Follow player after first stop 
+----
 
-If Hit:  
 
+. If Hit:  
+
+----
 They run 
 
+----
+
+----
 Lose life points 
 
+----
+
+----
 In low health: drop items 
 
+----
+
+----
 KO: drop items 
+----
+
 
 # Camera Movements: 
 
+----
 Moves slightly to the side if player moves there:   
 
+----
+
+----
 Creates left and right boundaries 
 
+----
+
+----
 No up and down movements 
 
+----
+
+----
 Orthographic  
+----
 
-Environment: 
 
-Pickables cans: 
+# Environment: 
 
+. Pickables cans: 
+
+----
 Button: C 
 
+----
+
+----
 As weapon  
 
+----
+
+----
 As life replenishment: 
 
+----
+
+----
+----
+
+----
+----
 Player must the vending machine to get drinks 
 
-Destructible décor: 
+----
+----
+----
 
+----
+
+
+. Destructible décor: 
+
+----
 Lamp posts  
 
+----
+
+----
 Street barrier 
+----
+
 
 
 # UI 
 
-Up screen: 
+. Up screen: 
 
+----
 left: 
 
+----
+
+----
 Health bar 
 
+----
+
+----
 Combo bar 
 
+----
+
+----
 Player head image 
+----
 
-Middle  
 
+. Middle  
+
+----
 Score 
 
+----
+
+----
 Down screen: 
+----
 
-Left: 
 
+. Left: 
+
+----
 Pause /Play session button 
+----
 
-Right  
 
+. Right  
+
+----
 Mute/Play music button 
+----
