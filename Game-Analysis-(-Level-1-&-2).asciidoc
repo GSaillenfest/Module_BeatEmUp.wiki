@@ -6,7 +6,7 @@ Document content :
 
 # Player:  
 
-. Faces:  
+Faces:  
 ----
 Right and left only 
 
@@ -15,7 +15,7 @@ Right and left only
 No diagonal
 ----
 
-.. Movement in 4 directions:  
+Movement in 4 directions:  
 
 ----
 Up: Button 	▲ 
@@ -37,9 +37,9 @@ Left: Button 	◄
 ----
 
 
-. Constant Run speed  
+Constant Run speed  
 
-. Attack:  
+Attack:  
 
 ----
 Button: C 
@@ -80,7 +80,7 @@ Super Combo: X + C (prolonged click: Combo timer in upper left side)
 ----
   
 
-. Jump:  
+Jump:  
 
 ----
 Button: X 
@@ -106,7 +106,7 @@ If death ½ life: instant respawn
 
 # Enemies: 
 
-. Spawn after a small delay: 
+Spawn after a small delay: 
 
 ----
 On the sides 
@@ -128,7 +128,7 @@ Follow player after first stop
 ----
 
 
-. If Hit:  
+If Hit:  
 
 ----
 They run 
@@ -174,7 +174,7 @@ Orthographic
 
 # Environment: 
 
-. Pickables cans: 
+Pickables cans: 
 
 ----
 Button: C 
@@ -205,7 +205,7 @@ Player must the vending machine to get drinks
 ----
 
 
-. Destructible décor: 
+Destructible décor: 
 
 ----
 Lamp posts  
@@ -220,7 +220,7 @@ Street barrier
 
 # UI 
 
-. Up screen: 
+Up screen: 
 
 ----
 left: 
@@ -242,7 +242,7 @@ Player head image
 ----
 
 
-. Middle  
+Middle  
 
 ----
 Score 
@@ -254,14 +254,14 @@ Down screen:
 ----
 
 
-. Left: 
+Left: 
 
 ----
 Pause /Play session button 
 ----
 
 
-. Right  
+Right  
 
 ----
 Mute/Play music button 
