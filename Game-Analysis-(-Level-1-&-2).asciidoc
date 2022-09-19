@@ -6,41 +6,79 @@ Document content :
 
 # Player:  
 
-Faces:  
-
+. Faces:  
+----
 Right and left only 
 
+----
+----
 No diagonal
+----
 
-Movement in 4 directions:  
+. Movement in 4 directions:  
 
+----
 Up: Button 	▲ 
 
+----
+
+----
 Down: Button 	▼ 
 
+----
+
+----
 Right: Button	 ► 
 
+----
+
+----
 Left: Button 	◄ 
+----
 
-Constant Run speed  
 
-Attack:  
+. Constant Run speed  
 
+. Attack:  
+
+----
 Button: C 
+----
 
+----
 Successive clicks -> different player animations  
 
+----
+
+----
 Jab right 
 
+----
+
+----
 Jab left 
 
+----
+
+----
 Right upper cut 
 
+----
+
+----
 Left down hook 
 
+----
+
+----
 Combo: X + C  
 
-Super Combo: X + C (prolonged click: Combo timer in upper left side)  
+----
+
+----
+Super Combo: X + C (prolonged click: Combo timer in upper left side)
+----
+  
 
 Jump:  
 
