@@ -188,21 +188,10 @@ As weapon
 
 ----
 As life replenishment: 
-
-----
-
-----
-----
-
-----
-----
 Player must the vending machine to get drinks 
 
 ----
-----
-----
 
-----
 
 
 Destructible décor: 
