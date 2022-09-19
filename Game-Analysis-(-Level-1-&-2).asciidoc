@@ -76,8 +76,6 @@ In low health: drop items
 
 KO: drop items 
 
- 
-
 #Camera Movements: 
 
 Moves slightly to the side if player moves there:   
@@ -105,6 +103,7 @@ Destructible décor:
 Lamp posts  
 
 Street barrier 
+
 
 #UI 
 
