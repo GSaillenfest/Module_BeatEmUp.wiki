@@ -73,7 +73,7 @@ Left down hook
 ----
 
 ----
-Combo: X + C  
+Combo: X > C  
 
 ----
 
