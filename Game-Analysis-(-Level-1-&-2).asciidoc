@@ -86,6 +86,7 @@ Jump:
 
 ----
 Button: X 
+Can use simple attacks if jump state active and attack activated
 ----
 
 
@@ -190,7 +191,8 @@ As weapon
 
 ----
 As life replenishment: 
-Player must the vending machine to get drinks 
+Player must hit the vending machine to get drinks  (max 2)
+if drunk with full health bar : No impact
 
 ----
 
@@ -207,6 +209,9 @@ Lamp posts
 Street barrier 
 ----
 
+----
+Vending machine : if 2 cans have already been given and player continous to hit machine
+----
 
 
 # UI 
