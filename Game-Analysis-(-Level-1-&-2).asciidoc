@@ -1,8 +1,8 @@
 
 [Original Game Analysis Lvl 1&2.docx](https://github.com/GSaillenfest/Module_BeatEmAll/files/9601456/Original.Game.Analysis.Lvl.1.2.docx)
-
-
-[Original Game Analysis Lvl 1&2.pdf](https://github.com/GSaillenfest/Module_BeatEmAll/files/9601457/Original.Game.Analysis.Lvl.1.2.pdf)
+▲ Initial Draft
+___________
+▼ Updated
 
 Document content :
 
@@ -216,49 +216,32 @@ Vending machine : if 2 cans have already been given and player continous to hit 
 
 # UI 
 
-Up screen: 
+Screen Header: 
 
 ----
 left: 
-
-----
-
-----
 Health bar 
-
+Combo bar ; Player head image .
 ----
 
 ----
-Combo bar 
-
-----
-
-----
-Player head image 
-----
-
-
-Middle  
-
-----
+Middle:
 Score 
-
 ----
 
+Middle of the screen:
 ----
-Down screen: 
-----
+After destruction of all Enemies in level : (GO!) Arrow direction indicator to go to next level
+
+Down Footer: 
 
 
+----
 Left: 
-
-----
 Pause /Play session button 
 ----
 
-
-Right  
-
 ----
+Right  :
 Mute/Play music button 
 ----
