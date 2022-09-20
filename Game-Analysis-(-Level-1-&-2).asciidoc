@@ -232,15 +232,13 @@ Score
 Middle of the screen:
 ----
 After destruction of all Enemies in level : (GO!) Arrow direction indicator to go to next level
+----
 
-Down Footer: 
-
-
+Screen Footer: 
 ----
 Left: 
 Pause /Play session button 
 ----
-
 ----
 Right  :
 Mute/Play music button 
