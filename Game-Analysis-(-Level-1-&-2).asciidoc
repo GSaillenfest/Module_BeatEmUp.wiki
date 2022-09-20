@@ -58,7 +58,7 @@ Jab right
 ----
 
 ----
-Jab left 
+Cross left 
 
 ----
 
