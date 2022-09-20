@@ -210,7 +210,7 @@ Street barrier
 ----
 
 ----
-Vending machine : if 2 cans have already been given and player continous to hit machine
+Vending machine : if 2 cans have already been given and player continues to hit machine
 ----
 
 
